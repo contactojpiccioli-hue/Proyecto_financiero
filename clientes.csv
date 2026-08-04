@@ -1,0 +1,501 @@
+cliente_id,nombre,apellido,segmento,provincia,fecha_alta,edad,ingresos_anuales,score_crediticio,estado
+CLI-00001,Mateo,Fernández,Retail,Salta,2023-08-02,29,452451,631,Activo
+CLI-00002,Sofía,Vargas,Retail,Buenos Aires,2021-04-02,30,1944492,745,Inactivo
+CLI-00003,Juan,González,Premium,Mendoza,2020-06-27,59,2969668,673,Activo
+CLI-00004,Alejandro,Molina,Retail,CABA,2020-07-10,35,887925,677,Activo
+CLI-00005,Paula,Moreno,Retail,CABA,2020-02-24,57,816992,685,Activo
+CLI-00006,Mateo,González,Retail,Córdoba,2021-03-27,50,1635779,660,Activo
+CLI-00007,Agustina,Díaz,Retail,Córdoba,2024-04-03,32,1864104,729,Activo
+CLI-00008,Nicolás,López,Retail,Buenos Aires,2021-07-23,31,851545,678,Inactivo
+CLI-00009,Florencia,Ruiz,Private Banking,Tucumán,2020-07-08,46,14490526,794,Activo
+CLI-00010,Diego,Vargas,Retail,Buenos Aires,2023-05-21,38,491122,785,Activo
+CLI-00011,Paula,Torres,Retail,Córdoba,2020-09-12,46,565255,622,Activo
+CLI-00012,Florencia,Ríos,Retail,Salta,2024-08-25,62,1697129,779,Activo
+CLI-00013,Juan,Fernández,Retail,Buenos Aires,2021-01-28,67,545867,733,Activo
+CLI-00014,Isabella,López,Retail,CABA,2024-05-02,40,567335,683,Activo
+CLI-00015,Florencia,Pérez,Retail,Córdoba,2022-02-17,39,1350870,804,Activo
+CLI-00016,Mateo,Martínez,Corporate,Buenos Aires,2022-01-28,44,6514944,820,Suspendido
+CLI-00017,Paula,Fernández,Retail,Tucumán,2023-06-01,62,758903,791,Activo
+CLI-00018,Mateo,Vargas,Retail,CABA,2020-11-30,51,1195775,780,Activo
+CLI-00019,Juan,Fernández,Corporate,Santa Fe,2021-03-25,65,8440561,769,Activo
+CLI-00020,Tomás,Suárez,Retail,Mendoza,2024-08-10,24,1061552,714,Activo
+CLI-00021,Nicolás,Romero,Retail,Mendoza,2020-05-15,35,1589462,800,Activo
+CLI-00022,Diego,García,Premium,Tucumán,2023-09-04,53,2859400,510,Activo
+CLI-00023,Paula,Vargas,Retail,Buenos Aires,2021-06-26,30,917215,785,Activo
+CLI-00024,Agustina,Ríos,Premium,CABA,2021-06-22,69,3651931,702,Activo
+CLI-00025,Martín,Castro,Retail,Tucumán,2022-03-28,45,859948,748,Activo
+CLI-00026,Juan,López,Retail,CABA,2022-10-07,27,1984990,793,Activo
+CLI-00027,Agustina,Molina,Corporate,Buenos Aires,2020-11-09,62,5684052,858,Inactivo
+CLI-00028,Romina,Herrera,Corporate,CABA,2020-05-10,46,9402509,770,Activo
+CLI-00029,María,López,Corporate,Rosario,2022-12-19,38,12281590,657,Activo
+CLI-00030,Mateo,Díaz,Retail,Buenos Aires,2023-10-28,56,1974704,747,Activo
+CLI-00031,Valentina,Herrera,Private Banking,CABA,2020-08-16,40,37176602,876,Activo
+CLI-00032,Alejandro,Pérez,Private Banking,Salta,2020-01-07,68,25675739,818,Activo
+CLI-00033,Camila,Castro,Retail,Buenos Aires,2022-11-05,28,1711349,667,Activo
+CLI-00034,Florencia,Pérez,Retail,Mar del Plata,2023-06-01,34,720527,720,Activo
+CLI-00035,María,Molina,Retail,Córdoba,2023-01-09,71,1512232,781,Suspendido
+CLI-00036,Sofía,Ruiz,Premium,Buenos Aires,2021-10-25,53,1281691,628,Activo
+CLI-00037,Juan,Fernández,Retail,Santa Fe,2024-12-04,41,902167,649,Activo
+CLI-00038,Lucas,Medina,Corporate,CABA,2024-12-03,58,4321324,794,Activo
+CLI-00039,Paula,García,Premium,Buenos Aires,2024-07-29,26,4390196,679,Activo
+CLI-00040,Paula,Pérez,Retail,Santa Fe,2020-09-19,64,1396739,646,Activo
+CLI-00041,Agustina,Romero,Private Banking,Buenos Aires,2021-06-26,55,48707828,805,Activo
+CLI-00042,Santiago,Torres,Premium,Tucumán,2023-01-09,70,4261552,764,Activo
+CLI-00043,Florencia,Herrera,Retail,Buenos Aires,2022-03-28,64,1762893,604,Activo
+CLI-00044,Isabella,Fernández,Retail,Mendoza,2022-11-25,50,653764,815,Inactivo
+CLI-00045,Gonzalo,Vargas,Corporate,Tucumán,2020-05-11,43,3352896,832,Activo
+CLI-00046,María,Martínez,Retail,Buenos Aires,2021-04-16,59,861829,869,Activo
+CLI-00047,Isabella,Martínez,Premium,Buenos Aires,2023-12-20,62,1446934,757,Activo
+CLI-00048,Alejandro,Fernández,Retail,CABA,2020-03-05,43,548598,797,Activo
+CLI-00049,Santiago,Vargas,Premium,Córdoba,2021-07-24,64,3235975,753,Activo
+CLI-00050,Gonzalo,Medina,Retail,CABA,2020-09-27,68,1597564,713,Activo
+CLI-00051,Agustina,Romero,Corporate,Santa Fe,2021-05-12,72,10935169,926,Activo
+CLI-00052,Agustina,Ruiz,Retail,Buenos Aires,2020-07-12,28,1781986,727,Activo
+CLI-00053,Juan,López,Retail,Buenos Aires,2022-05-17,48,1379421,710,Activo
+CLI-00054,Sofía,Fernández,Private Banking,Salta,2020-05-04,47,30770212,786,Inactivo
+CLI-00055,Diego,García,Corporate,CABA,2021-01-27,34,11997381,825,Activo
+CLI-00056,Diego,Fernández,Premium,Santa Fe,2022-05-14,33,2368303,727,Activo
+CLI-00057,Paula,López,Premium,Misiones,2024-11-25,26,3058625,804,Activo
+CLI-00058,María,Martínez,Premium,Mendoza,2020-04-13,63,3467390,724,Activo
+CLI-00059,Agustina,Medina,Retail,CABA,2024-03-23,37,748779,744,Activo
+CLI-00060,Juan,Pérez,Corporate,Córdoba,2022-09-12,35,9728339,818,Activo
+CLI-00061,Mateo,Herrera,Premium,Tucumán,2022-02-15,22,2837547,810,Inactivo
+CLI-00062,Paula,Medina,Retail,CABA,2021-08-07,49,1860858,681,Activo
+CLI-00063,Santiago,Rodríguez,Retail,Córdoba,2020-11-13,34,1022241,726,Activo
+CLI-00064,Juan,Díaz,Premium,Buenos Aires,2023-04-01,69,3474131,682,Activo
+CLI-00065,Carolina,Castro,Retail,Córdoba,2020-04-27,25,1625109,807,Activo
+CLI-00066,Juan,Castro,Retail,Santa Fe,2024-10-12,55,730160,723,Activo
+CLI-00067,Romina,Martínez,Retail,Santa Fe,2020-06-13,33,543699,667,Activo
+CLI-00068,Sofía,Ríos,Private Banking,Córdoba,2023-10-14,37,35096918,854,Activo
+CLI-00069,Juan,Molina,Retail,Buenos Aires,2021-05-19,59,1646797,658,Activo
+CLI-00070,Gonzalo,Ríos,Retail,Buenos Aires,2020-06-16,48,1778611,852,Activo
+CLI-00071,Santiago,Díaz,Retail,Mendoza,2022-12-06,42,946865,750,Activo
+CLI-00072,Martín,Torres,Premium,CABA,2021-05-03,38,2860046,852,Activo
+CLI-00073,Lucas,González,Retail,Tucumán,2022-07-25,42,1976774,701,Activo
+CLI-00074,Sofía,Martínez,Retail,Córdoba,2022-07-27,61,1580683,869,Activo
+CLI-00075,Mateo,García,Retail,CABA,2023-01-06,35,1460917,843,Activo
+CLI-00076,Florencia,Torres,Retail,CABA,2021-12-15,26,912301,825,Activo
+CLI-00077,Camila,Molina,Retail,Rosario,2020-11-19,50,1539210,703,Activo
+CLI-00078,María,Vargas,Premium,Salta,2024-07-10,63,3418538,724,Activo
+CLI-00079,Martín,Suárez,Retail,Santa Fe,2021-09-05,64,617236,774,Activo
+CLI-00080,Paula,García,Retail,Salta,2020-08-24,28,1956960,725,Inactivo
+CLI-00081,Santiago,Díaz,Retail,Buenos Aires,2021-07-11,40,1668420,681,Activo
+CLI-00082,Mateo,Castro,Retail,Rosario,2021-02-20,65,1730093,736,Activo
+CLI-00083,Lucas,Moreno,Corporate,CABA,2022-09-27,38,3852264,862,Activo
+CLI-00084,María,Díaz,Corporate,Mendoza,2024-08-25,39,3739653,761,Activo
+CLI-00085,Mateo,Pérez,Premium,Tucumán,2024-04-28,30,3872247,576,Suspendido
+CLI-00086,Agustina,Vargas,Premium,CABA,2024-02-27,50,3513915,622,Inactivo
+CLI-00087,Martín,Vargas,Corporate,CABA,2020-01-20,29,4262382,803,Activo
+CLI-00088,Paula,García,Corporate,Córdoba,2020-03-14,45,12772888,774,Inactivo
+CLI-00089,Camila,Ruiz,Retail,Buenos Aires,2022-05-30,30,487721,698,Inactivo
+CLI-00090,Santiago,Fernández,Private Banking,Salta,2024-06-18,24,32012171,787,Activo
+CLI-00091,Paula,Moreno,Retail,CABA,2023-09-27,28,1141717,887,Activo
+CLI-00092,Isabella,Pérez,Premium,Tucumán,2023-06-25,69,1848243,719,Activo
+CLI-00093,María,Pérez,Retail,Córdoba,2024-06-26,33,1264644,648,Activo
+CLI-00094,Isabella,Suárez,Corporate,CABA,2024-02-17,43,9907400,761,Activo
+CLI-00095,Sofía,Álvarez,Premium,Buenos Aires,2020-11-22,72,4141373,685,Activo
+CLI-00096,Isabella,Romero,Corporate,Mendoza,2024-11-21,24,10896868,717,Activo
+CLI-00097,Camila,Fernández,Corporate,Salta,2024-07-30,51,8866294,756,Suspendido
+CLI-00098,Santiago,Álvarez,Retail,Tucumán,2021-04-01,23,1784189,828,Activo
+CLI-00099,Mateo,Ruiz,Retail,Mar del Plata,2021-11-03,39,545585,695,Activo
+CLI-00100,Paula,Díaz,Retail,Buenos Aires,2023-08-06,54,1238186,719,Activo
+CLI-00101,Valentina,Ríos,Retail,Santa Fe,2020-02-26,29,947807,759,Activo
+CLI-00102,Romina,Moreno,Retail,CABA,2021-06-27,24,627336,727,Inactivo
+CLI-00103,Agustina,Molina,Retail,Salta,2021-12-08,68,1057829,725,Activo
+CLI-00104,Gonzalo,Romero,Private Banking,Buenos Aires,2022-11-13,29,33850027,820,Activo
+CLI-00105,Agustina,González,Premium,Mendoza,2021-06-05,24,4172860,759,Activo
+CLI-00106,Santiago,Ruiz,Premium,Santa Fe,2022-11-30,56,4080887,895,Inactivo
+CLI-00107,Nicolás,Molina,Retail,Buenos Aires,2022-06-02,26,1793007,655,Activo
+CLI-00108,Camila,Castro,Retail,Santa Fe,2021-10-04,64,661358,747,Activo
+CLI-00109,Nicolás,Álvarez,Retail,Tucumán,2021-09-25,64,1256462,870,Activo
+CLI-00110,Martín,Romero,Retail,Mar del Plata,2023-11-28,40,1562687,614,Inactivo
+CLI-00111,Valentina,Molina,Private Banking,Rosario,2022-05-11,64,33444008,817,Activo
+CLI-00112,Paula,González,Corporate,Misiones,2023-03-11,41,9812810,704,Activo
+CLI-00113,Agustina,Ríos,Private Banking,Rosario,2021-09-14,40,22105121,721,Inactivo
+CLI-00114,Diego,Herrera,Retail,Buenos Aires,2023-05-27,63,1075805,647,Inactivo
+CLI-00115,Alejandro,Medina,Corporate,Misiones,2022-06-24,65,6585314,805,Suspendido
+CLI-00116,Lucas,Torres,Private Banking,Rosario,2024-06-13,72,19387796,814,Activo
+CLI-00117,Nicolás,Martínez,Private Banking,Santa Fe,2022-11-21,64,49557889,881,Activo
+CLI-00118,Camila,Fernández,Retail,Buenos Aires,2024-08-03,70,892555,844,Activo
+CLI-00119,María,Rodríguez,Retail,Rosario,2024-07-09,34,709023,729,Activo
+CLI-00120,Lucas,Herrera,Premium,Rosario,2021-05-16,52,3763868,771,Activo
+CLI-00121,Santiago,Álvarez,Premium,Buenos Aires,2022-04-28,62,3614538,829,Activo
+CLI-00122,Martín,González,Retail,CABA,2022-10-09,47,911672,625,Activo
+CLI-00123,Agustina,Fernández,Corporate,CABA,2024-03-17,71,4788238,765,Activo
+CLI-00124,Diego,Rodríguez,Premium,Rosario,2020-12-26,66,3372472,826,Inactivo
+CLI-00125,Diego,García,Retail,Mar del Plata,2023-02-15,37,654507,697,Activo
+CLI-00126,Paula,Molina,Private Banking,Córdoba,2024-06-29,51,43643657,767,Activo
+CLI-00127,Romina,Castro,Retail,Buenos Aires,2021-10-11,70,1328143,773,Activo
+CLI-00128,Valentina,Medina,Retail,Buenos Aires,2022-05-23,57,1335148,678,Activo
+CLI-00129,Mateo,Castro,Corporate,Córdoba,2022-07-10,38,7147994,767,Activo
+CLI-00130,Mateo,Herrera,Retail,Buenos Aires,2022-09-19,62,901734,681,Activo
+CLI-00131,Isabella,Suárez,Retail,Buenos Aires,2020-06-07,67,999215,605,Activo
+CLI-00132,Lucas,García,Retail,Córdoba,2021-11-18,42,1532781,704,Activo
+CLI-00133,Martín,Romero,Retail,Tucumán,2020-11-04,36,1203283,788,Activo
+CLI-00134,Nicolás,Vargas,Premium,Buenos Aires,2020-05-11,48,2909595,670,Activo
+CLI-00135,Santiago,Moreno,Retail,Córdoba,2022-08-12,48,530580,669,Activo
+CLI-00136,María,Ríos,Premium,Buenos Aires,2022-03-08,71,3649806,544,Activo
+CLI-00137,Florencia,Torres,Premium,Mar del Plata,2022-02-18,52,1224729,642,Activo
+CLI-00138,Paula,Vargas,Retail,Córdoba,2024-03-23,46,1278751,726,Activo
+CLI-00139,Carolina,Fernández,Retail,CABA,2024-06-26,60,862503,635,Activo
+CLI-00140,María,Álvarez,Retail,Buenos Aires,2021-07-12,49,1418465,667,Inactivo
+CLI-00141,Tomás,Pérez,Premium,Mendoza,2021-11-19,64,4048527,650,Activo
+CLI-00142,Romina,Vargas,Retail,Santa Fe,2024-09-17,51,667654,719,Activo
+CLI-00143,Gonzalo,González,Retail,Buenos Aires,2020-02-25,47,1641289,831,Activo
+CLI-00144,Martín,Herrera,Premium,CABA,2020-06-20,63,2997732,615,Suspendido
+CLI-00145,Tomás,Díaz,Premium,Buenos Aires,2021-01-07,25,2291174,683,Activo
+CLI-00146,Nicolás,Álvarez,Retail,Buenos Aires,2021-03-09,51,1085445,669,Activo
+CLI-00147,Mateo,Martínez,Retail,Mar del Plata,2021-07-23,70,1284085,519,Activo
+CLI-00148,Juan,Ruiz,Private Banking,Buenos Aires,2022-08-21,23,44199799,796,Activo
+CLI-00149,Juan,González,Retail,Santa Fe,2021-04-04,63,543903,780,Inactivo
+CLI-00150,María,Molina,Premium,Santa Fe,2021-05-21,34,4719980,666,Activo
+CLI-00151,Carolina,López,Retail,CABA,2020-11-08,37,664704,765,Activo
+CLI-00152,Mateo,Ruiz,Retail,Buenos Aires,2023-03-01,35,1375246,771,Activo
+CLI-00153,Sofía,Pérez,Retail,Córdoba,2020-12-09,60,1673490,587,Activo
+CLI-00154,María,Torres,Retail,CABA,2021-09-29,28,1613589,800,Activo
+CLI-00155,Tomás,Romero,Retail,Mendoza,2023-03-25,65,1187075,673,Activo
+CLI-00156,Isabella,López,Premium,Córdoba,2020-06-04,59,4096646,766,Activo
+CLI-00157,Romina,López,Corporate,Salta,2023-11-28,71,8059717,798,Activo
+CLI-00158,Florencia,Vargas,Retail,Buenos Aires,2024-06-18,58,486128,727,Activo
+CLI-00159,Lucas,Castro,Premium,Rosario,2022-05-27,64,2754286,672,Activo
+CLI-00160,Agustina,Medina,Retail,Buenos Aires,2023-08-19,43,426533,767,Activo
+CLI-00161,Diego,García,Premium,Córdoba,2020-08-04,49,2719126,698,Activo
+CLI-00162,Mateo,Molina,Corporate,CABA,2022-06-10,33,11753457,696,Activo
+CLI-00163,Carolina,Herrera,Premium,Córdoba,2024-07-13,56,4449081,691,Activo
+CLI-00164,Mateo,Díaz,Corporate,CABA,2022-06-11,68,12940074,828,Activo
+CLI-00165,Mateo,Herrera,Retail,Salta,2024-10-10,37,581745,650,Activo
+CLI-00166,Gonzalo,Molina,Premium,Santa Fe,2021-05-14,70,3149128,687,Activo
+CLI-00167,María,Medina,Corporate,Tucumán,2023-09-30,46,8643798,749,Activo
+CLI-00168,Carolina,Romero,Premium,Buenos Aires,2024-10-08,42,1962691,758,Activo
+CLI-00169,Mateo,Molina,Retail,Rosario,2021-12-27,38,1113742,746,Activo
+CLI-00170,María,Castro,Corporate,Buenos Aires,2023-12-07,39,12324626,808,Activo
+CLI-00171,Agustina,Medina,Retail,Mendoza,2021-01-26,27,906160,830,Activo
+CLI-00172,Carolina,Medina,Retail,CABA,2023-02-11,70,903995,800,Activo
+CLI-00173,Lucas,Torres,Retail,Mar del Plata,2022-07-06,72,436161,648,Activo
+CLI-00174,Camila,Ríos,Private Banking,Buenos Aires,2021-03-29,47,24327933,917,Activo
+CLI-00175,Alejandro,Ruiz,Retail,Rosario,2022-01-25,52,1560716,730,Inactivo
+CLI-00176,Nicolás,Ruiz,Premium,Mendoza,2022-05-21,69,3508496,656,Inactivo
+CLI-00177,Camila,Suárez,Premium,Santa Fe,2023-12-10,51,2336305,757,Activo
+CLI-00178,Santiago,Díaz,Premium,Salta,2021-04-17,29,4225285,640,Inactivo
+CLI-00179,Valentina,Romero,Private Banking,Rosario,2020-09-01,69,43961221,921,Activo
+CLI-00180,Mateo,Ríos,Retail,Buenos Aires,2021-03-19,69,1415438,761,Activo
+CLI-00181,Camila,López,Corporate,Buenos Aires,2024-04-05,55,13012487,673,Activo
+CLI-00182,Isabella,Ruiz,Corporate,CABA,2024-09-01,34,7970190,873,Activo
+CLI-00183,Paula,García,Retail,Córdoba,2021-01-02,41,429671,719,Activo
+CLI-00184,Paula,Torres,Retail,Mar del Plata,2021-07-15,24,514349,614,Activo
+CLI-00185,Carolina,López,Premium,Santa Fe,2023-11-29,30,3875419,638,Activo
+CLI-00186,Camila,Medina,Private Banking,Buenos Aires,2024-11-22,22,46524797,922,Activo
+CLI-00187,Valentina,Rodríguez,Retail,Mendoza,2022-09-07,50,1114512,724,Activo
+CLI-00188,Lucas,Álvarez,Corporate,Buenos Aires,2021-06-01,52,4914064,762,Activo
+CLI-00189,Juan,García,Premium,Buenos Aires,2022-10-04,26,3620202,831,Activo
+CLI-00190,Lucas,Fernández,Retail,CABA,2020-11-01,58,1037189,507,Activo
+CLI-00191,Romina,Molina,Retail,Buenos Aires,2020-08-30,57,1272780,708,Inactivo
+CLI-00192,Alejandro,Álvarez,Retail,Santa Fe,2024-06-07,61,873300,762,Activo
+CLI-00193,Gonzalo,Moreno,Retail,Buenos Aires,2022-07-11,50,1023594,712,Activo
+CLI-00194,Juan,Molina,Retail,Buenos Aires,2021-09-17,58,1702388,722,Activo
+CLI-00195,Santiago,Romero,Retail,Buenos Aires,2024-02-24,28,1999575,760,Activo
+CLI-00196,Valentina,Fernández,Retail,Buenos Aires,2021-06-25,64,570262,635,Activo
+CLI-00197,Valentina,González,Premium,Rosario,2020-12-21,57,1514844,851,Inactivo
+CLI-00198,Romina,Medina,Retail,CABA,2022-04-16,50,1845716,639,Inactivo
+CLI-00199,Camila,Torres,Retail,Buenos Aires,2021-08-19,24,885440,586,Activo
+CLI-00200,Isabella,Suárez,Corporate,Tucumán,2023-12-10,51,4194198,754,Activo
+CLI-00201,Gonzalo,Romero,Premium,CABA,2024-06-01,72,3821683,607,Activo
+CLI-00202,Isabella,García,Retail,Córdoba,2022-05-20,29,1542030,736,Activo
+CLI-00203,Juan,Pérez,Premium,Buenos Aires,2021-06-28,31,1499514,712,Inactivo
+CLI-00204,Gonzalo,Torres,Retail,Mar del Plata,2024-06-11,41,1647897,690,Activo
+CLI-00205,Camila,Álvarez,Retail,Córdoba,2022-06-18,29,1382930,715,Activo
+CLI-00206,Carolina,Herrera,Retail,Buenos Aires,2021-07-11,54,1532423,721,Inactivo
+CLI-00207,Agustina,Díaz,Retail,CABA,2020-06-13,60,483594,747,Activo
+CLI-00208,Lucas,Fernández,Corporate,Buenos Aires,2023-05-21,38,3433940,704,Activo
+CLI-00209,María,Suárez,Premium,Rosario,2023-10-12,58,3662572,849,Activo
+CLI-00210,Valentina,Medina,Premium,Buenos Aires,2023-03-26,24,4400711,845,Inactivo
+CLI-00211,Mateo,Pérez,Retail,CABA,2022-11-28,63,1327422,692,Activo
+CLI-00212,Carolina,Martínez,Premium,Buenos Aires,2023-04-13,49,3862480,735,Activo
+CLI-00213,Nicolás,Díaz,Retail,CABA,2022-08-20,44,1256368,765,Activo
+CLI-00214,Nicolás,Moreno,Retail,Santa Fe,2023-10-04,28,737274,579,Inactivo
+CLI-00215,Tomás,Vargas,Premium,Buenos Aires,2023-11-21,53,2408873,768,Activo
+CLI-00216,Nicolás,Suárez,Retail,Córdoba,2020-03-16,51,584674,598,Activo
+CLI-00217,Alejandro,González,Retail,Tucumán,2021-10-24,29,1247616,734,Activo
+CLI-00218,Agustina,Rodríguez,Retail,Mendoza,2023-09-08,56,1368834,693,Activo
+CLI-00219,Romina,Medina,Retail,Tucumán,2021-01-19,55,1158706,632,Activo
+CLI-00220,Juan,Romero,Premium,CABA,2023-07-04,50,4387631,794,Activo
+CLI-00221,Camila,Herrera,Corporate,Buenos Aires,2021-06-30,57,5198037,778,Inactivo
+CLI-00222,Sofía,González,Retail,Rosario,2024-12-08,66,1416514,764,Activo
+CLI-00223,Isabella,Pérez,Premium,Rosario,2023-07-14,60,4552564,806,Activo
+CLI-00224,Paula,Moreno,Retail,Buenos Aires,2021-09-28,57,428677,754,Suspendido
+CLI-00225,Diego,López,Retail,Córdoba,2020-07-09,36,637945,736,Inactivo
+CLI-00226,Camila,Castro,Retail,Mendoza,2023-08-19,31,1445169,716,Activo
+CLI-00227,Carolina,Medina,Corporate,Rosario,2023-12-15,39,9970771,719,Activo
+CLI-00228,Martín,Álvarez,Retail,Buenos Aires,2021-05-14,51,1556086,760,Activo
+CLI-00229,Martín,Martínez,Retail,Mendoza,2021-01-25,60,1465858,753,Activo
+CLI-00230,Agustina,Díaz,Premium,CABA,2021-07-19,71,4513526,565,Activo
+CLI-00231,María,Torres,Corporate,Santa Fe,2024-06-01,54,7482413,792,Activo
+CLI-00232,Gonzalo,Ríos,Premium,Misiones,2024-01-26,41,4712628,678,Activo
+CLI-00233,Diego,Vargas,Retail,Santa Fe,2023-09-13,53,711627,832,Inactivo
+CLI-00234,Paula,Vargas,Private Banking,Tucumán,2022-09-18,44,30309667,799,Activo
+CLI-00235,Santiago,Fernández,Retail,Buenos Aires,2022-02-11,51,1074816,639,Activo
+CLI-00236,Agustina,Rodríguez,Retail,Buenos Aires,2023-03-17,46,889815,635,Activo
+CLI-00237,Tomás,Álvarez,Private Banking,CABA,2021-10-13,69,39740898,847,Activo
+CLI-00238,Carolina,Rodríguez,Private Banking,Tucumán,2023-09-21,72,18207615,811,Activo
+CLI-00239,Nicolás,López,Private Banking,Córdoba,2020-09-15,54,47606338,884,Activo
+CLI-00240,Alejandro,Herrera,Retail,Buenos Aires,2024-11-25,50,609110,670,Activo
+CLI-00241,Agustina,García,Premium,CABA,2020-02-01,68,1804631,675,Activo
+CLI-00242,Nicolás,Molina,Private Banking,Mar del Plata,2020-06-02,52,25785377,797,Inactivo
+CLI-00243,Lucas,Díaz,Premium,Buenos Aires,2023-11-19,47,3925612,663,Activo
+CLI-00244,Tomás,Díaz,Retail,Santa Fe,2024-10-11,65,1519087,663,Activo
+CLI-00245,Carolina,Vargas,Retail,Rosario,2023-07-07,67,1992581,763,Activo
+CLI-00246,Isabella,Torres,Premium,Buenos Aires,2020-03-14,61,1486977,806,Activo
+CLI-00247,Agustina,López,Retail,CABA,2021-04-10,69,589539,652,Activo
+CLI-00248,Sofía,Herrera,Retail,Mendoza,2024-04-06,62,1876166,719,Activo
+CLI-00249,María,Rodríguez,Corporate,Córdoba,2020-12-06,66,8024207,807,Activo
+CLI-00250,Camila,Ruiz,Retail,Mendoza,2021-10-26,72,517690,766,Activo
+CLI-00251,Isabella,Castro,Premium,Santa Fe,2022-02-06,49,1810563,691,Inactivo
+CLI-00252,Valentina,Pérez,Corporate,Mendoza,2022-04-23,58,14438712,848,Inactivo
+CLI-00253,Tomás,Molina,Premium,Tucumán,2020-12-24,27,3756393,690,Activo
+CLI-00254,Gonzalo,García,Premium,Buenos Aires,2023-10-31,37,3287367,653,Activo
+CLI-00255,Mateo,Herrera,Corporate,Córdoba,2021-04-20,51,13702263,715,Activo
+CLI-00256,Diego,Torres,Private Banking,Santa Fe,2021-06-06,64,8630650,906,Activo
+CLI-00257,Lucas,Herrera,Premium,Buenos Aires,2023-10-19,56,1862597,763,Activo
+CLI-00258,Agustina,Suárez,Retail,Santa Fe,2021-12-08,59,1027371,723,Inactivo
+CLI-00259,Tomás,Medina,Retail,Salta,2022-07-24,41,817788,705,Activo
+CLI-00260,Gonzalo,Ruiz,Premium,Buenos Aires,2020-08-06,37,2799557,687,Activo
+CLI-00261,Camila,González,Retail,Santa Fe,2023-03-23,40,1866494,749,Activo
+CLI-00262,Mateo,González,Retail,Buenos Aires,2024-08-26,64,1230064,677,Activo
+CLI-00263,Juan,Molina,Retail,Tucumán,2023-03-05,65,1961683,583,Activo
+CLI-00264,Isabella,Molina,Private Banking,CABA,2024-03-06,53,27206164,837,Activo
+CLI-00265,Santiago,Molina,Premium,Buenos Aires,2024-06-30,44,2118571,679,Activo
+CLI-00266,Martín,López,Premium,Santa Fe,2021-05-28,65,4369120,772,Activo
+CLI-00267,Camila,Herrera,Retail,Santa Fe,2023-07-09,63,482675,712,Activo
+CLI-00268,Martín,Martínez,Retail,Misiones,2020-03-09,59,1165169,700,Activo
+CLI-00269,Agustina,Pérez,Retail,Buenos Aires,2021-08-27,42,1967580,748,Activo
+CLI-00270,Florencia,Castro,Retail,Rosario,2021-02-15,30,1531220,747,Activo
+CLI-00271,Valentina,Suárez,Premium,Rosario,2022-10-24,39,4683254,756,Activo
+CLI-00272,Camila,Díaz,Premium,Buenos Aires,2024-08-15,52,4582657,735,Activo
+CLI-00273,Lucas,García,Premium,Córdoba,2024-07-05,29,3164324,776,Activo
+CLI-00274,Tomás,Vargas,Retail,Mendoza,2024-03-24,36,1818353,716,Activo
+CLI-00275,María,Suárez,Retail,Santa Fe,2022-01-19,27,1227482,605,Activo
+CLI-00276,Florencia,Suárez,Premium,CABA,2023-01-03,29,3107510,683,Activo
+CLI-00277,Florencia,López,Premium,CABA,2023-04-12,46,4649468,526,Activo
+CLI-00278,María,Molina,Corporate,Tucumán,2023-10-14,36,10910069,787,Activo
+CLI-00279,Romina,Fernández,Retail,Misiones,2024-12-15,57,1087879,912,Activo
+CLI-00280,Diego,Torres,Premium,Córdoba,2023-08-19,26,3865077,718,Activo
+CLI-00281,Martín,Rodríguez,Retail,Córdoba,2023-08-22,48,644687,698,Activo
+CLI-00282,Sofía,López,Retail,CABA,2020-03-17,41,1433108,713,Activo
+CLI-00283,Tomás,Herrera,Premium,Mendoza,2021-04-25,56,1769016,680,Activo
+CLI-00284,Paula,Moreno,Retail,Santa Fe,2022-01-29,64,1958477,684,Activo
+CLI-00285,Martín,Moreno,Retail,Salta,2023-04-17,69,1923788,864,Activo
+CLI-00286,Romina,Moreno,Corporate,Mendoza,2023-09-03,28,11209880,842,Activo
+CLI-00287,Florencia,Romero,Retail,Mar del Plata,2021-07-26,24,1847623,677,Activo
+CLI-00288,Florencia,López,Corporate,Córdoba,2022-06-27,50,6961312,799,Activo
+CLI-00289,Florencia,Rodríguez,Retail,Buenos Aires,2023-11-05,45,1541827,637,Activo
+CLI-00290,Sofía,Herrera,Premium,Santa Fe,2022-03-26,39,1996114,677,Activo
+CLI-00291,Romina,González,Premium,Mendoza,2020-07-06,64,2089636,629,Activo
+CLI-00292,Isabella,García,Premium,Buenos Aires,2020-04-13,72,2598838,765,Activo
+CLI-00293,Lucas,Vargas,Retail,Córdoba,2024-05-30,58,830347,794,Inactivo
+CLI-00294,Isabella,Díaz,Retail,CABA,2021-02-28,59,852882,789,Activo
+CLI-00295,María,Suárez,Private Banking,Buenos Aires,2024-05-04,31,47995650,900,Inactivo
+CLI-00296,Paula,Suárez,Premium,Córdoba,2024-10-24,31,1745226,706,Inactivo
+CLI-00297,María,García,Retail,Santa Fe,2024-06-23,33,630532,790,Inactivo
+CLI-00298,Gonzalo,Díaz,Retail,Santa Fe,2020-01-31,44,898978,669,Activo
+CLI-00299,Juan,García,Premium,Mar del Plata,2020-02-02,33,2313032,751,Activo
+CLI-00300,Sofía,Martínez,Retail,Misiones,2024-02-28,48,1503281,717,Activo
+CLI-00301,Alejandro,Ríos,Retail,Rosario,2022-09-02,50,1159250,813,Activo
+CLI-00302,Isabella,Molina,Retail,CABA,2020-08-11,50,1456626,691,Activo
+CLI-00303,Camila,Herrera,Private Banking,CABA,2020-03-29,68,42993998,864,Activo
+CLI-00304,Carolina,Álvarez,Retail,Salta,2023-08-10,23,527560,663,Activo
+CLI-00305,Carolina,Herrera,Retail,Buenos Aires,2022-05-23,65,626412,552,Activo
+CLI-00306,Romina,García,Corporate,CABA,2020-05-30,27,8404139,865,Activo
+CLI-00307,Romina,Ríos,Retail,Buenos Aires,2020-05-14,30,976750,788,Activo
+CLI-00308,Tomás,Molina,Premium,Santa Fe,2023-01-28,67,2563926,750,Activo
+CLI-00309,Alejandro,Molina,Premium,Rosario,2022-12-22,40,3103020,754,Activo
+CLI-00310,Sofía,Vargas,Retail,CABA,2022-05-31,28,1871738,778,Activo
+CLI-00311,Diego,Fernández,Retail,Buenos Aires,2024-01-16,35,1301922,724,Activo
+CLI-00312,Tomás,Moreno,Private Banking,CABA,2022-04-27,43,38433796,833,Activo
+CLI-00313,Agustina,Díaz,Retail,Córdoba,2024-02-03,28,1055461,650,Activo
+CLI-00314,Martín,Medina,Retail,CABA,2023-09-24,38,1184966,752,Activo
+CLI-00315,Lucas,Moreno,Retail,Mendoza,2020-05-17,27,579022,742,Suspendido
+CLI-00316,Florencia,García,Retail,Rosario,2020-07-16,69,1949367,667,Activo
+CLI-00317,Paula,Vargas,Premium,Rosario,2023-02-13,25,3659812,717,Inactivo
+CLI-00318,Agustina,Ruiz,Premium,Rosario,2021-11-06,64,1712675,880,Activo
+CLI-00319,Agustina,Rodríguez,Retail,Salta,2024-11-24,64,1973460,633,Activo
+CLI-00320,Florencia,López,Premium,CABA,2021-08-12,60,2510505,773,Activo
+CLI-00321,Martín,Medina,Retail,Santa Fe,2023-03-29,54,846145,800,Suspendido
+CLI-00322,Paula,Ruiz,Premium,Córdoba,2021-04-04,28,2668484,699,Activo
+CLI-00323,Gonzalo,Fernández,Corporate,CABA,2020-08-23,70,7673599,818,Activo
+CLI-00324,Paula,Molina,Premium,Tucumán,2024-07-11,49,4744837,707,Activo
+CLI-00325,Paula,González,Retail,Buenos Aires,2023-06-10,65,1747837,730,Activo
+CLI-00326,Mateo,González,Retail,CABA,2023-06-01,64,1854314,640,Activo
+CLI-00327,Camila,Díaz,Retail,CABA,2021-01-04,39,1873666,547,Activo
+CLI-00328,Martín,Ríos,Retail,Santa Fe,2021-12-19,22,780435,664,Activo
+CLI-00329,Martín,González,Retail,Rosario,2023-09-08,47,545931,900,Activo
+CLI-00330,Santiago,Álvarez,Retail,Buenos Aires,2020-07-06,69,1512502,608,Activo
+CLI-00331,Valentina,Ruiz,Premium,Córdoba,2022-05-09,51,2629821,588,Activo
+CLI-00332,Gonzalo,Molina,Premium,Tucumán,2021-09-30,68,2560560,780,Activo
+CLI-00333,Valentina,Molina,Retail,Mar del Plata,2020-06-22,25,726274,742,Activo
+CLI-00334,Mateo,Herrera,Private Banking,CABA,2020-04-11,65,13474843,816,Activo
+CLI-00335,Romina,Herrera,Retail,CABA,2023-09-17,49,1418506,567,Activo
+CLI-00336,Alejandro,López,Premium,Mendoza,2022-04-28,39,2104161,751,Activo
+CLI-00337,Camila,Ríos,Retail,Buenos Aires,2021-12-07,49,632552,642,Activo
+CLI-00338,Camila,Rodríguez,Retail,Mendoza,2022-09-23,55,1799078,764,Activo
+CLI-00339,Juan,González,Premium,CABA,2021-03-27,47,3713751,831,Suspendido
+CLI-00340,Martín,Suárez,Premium,Buenos Aires,2021-02-22,41,2085979,713,Activo
+CLI-00341,María,Medina,Private Banking,Santa Fe,2021-08-15,42,16052013,836,Activo
+CLI-00342,Martín,Álvarez,Retail,Santa Fe,2024-03-09,49,768458,620,Activo
+CLI-00343,Alejandro,Vargas,Premium,CABA,2022-12-26,67,2165154,664,Inactivo
+CLI-00344,Lucas,Álvarez,Retail,Santa Fe,2024-09-02,64,1142742,653,Activo
+CLI-00345,Agustina,González,Premium,Buenos Aires,2024-10-30,69,1377428,891,Activo
+CLI-00346,Gonzalo,Moreno,Corporate,Buenos Aires,2022-07-30,26,8252285,782,Activo
+CLI-00347,Agustina,Torres,Premium,Córdoba,2023-03-20,47,4175854,836,Activo
+CLI-00348,Nicolás,Pérez,Retail,Misiones,2020-08-23,47,443739,585,Activo
+CLI-00349,Florencia,Martínez,Premium,CABA,2024-06-29,61,3129786,798,Activo
+CLI-00350,Agustina,Ríos,Private Banking,Buenos Aires,2022-06-13,28,24328692,842,Activo
+CLI-00351,Tomás,Torres,Retail,Buenos Aires,2022-03-31,55,564934,850,Activo
+CLI-00352,Nicolás,Pérez,Corporate,Buenos Aires,2024-03-07,43,6717362,728,Activo
+CLI-00353,Sofía,Castro,Retail,Córdoba,2020-06-05,54,1727968,670,Activo
+CLI-00354,Florencia,García,Retail,Mar del Plata,2022-11-10,34,1132693,776,Activo
+CLI-00355,Mateo,Romero,Retail,CABA,2021-04-28,28,707115,775,Activo
+CLI-00356,Lucas,Pérez,Premium,Córdoba,2020-12-21,60,1841182,875,Activo
+CLI-00357,Diego,Ríos,Premium,Salta,2024-05-01,62,3272477,640,Activo
+CLI-00358,Gonzalo,Molina,Retail,Buenos Aires,2024-04-05,59,1341422,770,Activo
+CLI-00359,Martín,Herrera,Premium,CABA,2021-10-23,62,2525982,677,Activo
+CLI-00360,Camila,Suárez,Retail,Misiones,2020-05-19,52,1327377,607,Inactivo
+CLI-00361,Alejandro,Martínez,Retail,Rosario,2023-04-26,25,1138076,660,Activo
+CLI-00362,Juan,Rodríguez,Premium,Buenos Aires,2021-09-27,51,3095464,738,Inactivo
+CLI-00363,Lucas,Molina,Premium,Mendoza,2022-01-25,40,1521833,634,Activo
+CLI-00364,Diego,Ríos,Retail,Buenos Aires,2023-05-01,54,1206318,648,Inactivo
+CLI-00365,Juan,Herrera,Premium,CABA,2023-02-09,72,4299259,892,Activo
+CLI-00366,Santiago,Díaz,Retail,Mar del Plata,2024-07-16,58,1767002,629,Activo
+CLI-00367,Martín,Rodríguez,Private Banking,Rosario,2023-05-24,52,41646190,866,Activo
+CLI-00368,Lucas,Castro,Corporate,Rosario,2022-07-11,28,8761929,839,Activo
+CLI-00369,Isabella,Herrera,Retail,CABA,2023-08-16,33,482086,637,Activo
+CLI-00370,Romina,Pérez,Private Banking,Santa Fe,2022-06-18,55,43081026,818,Inactivo
+CLI-00371,Tomás,Moreno,Premium,Tucumán,2022-01-15,45,2386541,785,Activo
+CLI-00372,Romina,Rodríguez,Retail,CABA,2024-05-05,43,1823751,671,Activo
+CLI-00373,Nicolás,Martínez,Retail,Buenos Aires,2024-06-04,62,1757497,705,Suspendido
+CLI-00374,Tomás,Torres,Retail,Salta,2021-11-06,28,1570133,725,Activo
+CLI-00375,Romina,García,Retail,Buenos Aires,2021-05-31,68,1776914,561,Activo
+CLI-00376,Martín,Ruiz,Retail,Santa Fe,2021-11-13,27,1622093,702,Activo
+CLI-00377,Tomás,García,Retail,Misiones,2021-09-27,63,1864818,839,Activo
+CLI-00378,Camila,Vargas,Premium,Misiones,2023-05-03,67,1555337,670,Activo
+CLI-00379,Nicolás,García,Premium,Buenos Aires,2022-02-10,63,4520470,695,Activo
+CLI-00380,Lucas,Moreno,Private Banking,Tucumán,2023-10-04,66,43325659,760,Activo
+CLI-00381,Florencia,Torres,Retail,CABA,2022-11-07,45,438232,709,Activo
+CLI-00382,Carolina,Romero,Retail,CABA,2021-01-04,35,1116664,799,Activo
+CLI-00383,Lucas,Torres,Corporate,Mendoza,2021-04-08,30,5599548,781,Activo
+CLI-00384,Alejandro,Vargas,Retail,Buenos Aires,2024-09-25,72,612107,676,Activo
+CLI-00385,Juan,Díaz,Retail,Buenos Aires,2024-09-06,69,1504216,751,Activo
+CLI-00386,Martín,Molina,Retail,Misiones,2024-11-29,71,1696105,718,Activo
+CLI-00387,Valentina,Molina,Retail,Córdoba,2022-02-10,31,740257,766,Activo
+CLI-00388,Juan,Moreno,Corporate,Buenos Aires,2024-07-14,32,10342941,745,Activo
+CLI-00389,Isabella,Herrera,Premium,Córdoba,2022-01-16,65,4218161,650,Activo
+CLI-00390,Diego,Fernández,Premium,Mar del Plata,2023-06-04,40,4355757,537,Inactivo
+CLI-00391,Carolina,Romero,Premium,CABA,2022-12-29,37,2498002,592,Activo
+CLI-00392,Diego,Herrera,Corporate,Buenos Aires,2022-01-23,65,12570049,897,Inactivo
+CLI-00393,Tomás,Castro,Premium,Mar del Plata,2024-04-24,40,4463688,671,Activo
+CLI-00394,Santiago,Molina,Premium,Buenos Aires,2022-12-16,48,1879721,756,Activo
+CLI-00395,Carolina,Ruiz,Retail,Mendoza,2020-10-10,38,509428,665,Activo
+CLI-00396,Alejandro,López,Retail,Mendoza,2023-02-09,28,1891915,612,Activo
+CLI-00397,Mateo,Herrera,Retail,Tucumán,2021-08-06,27,736199,642,Activo
+CLI-00398,Lucas,Fernández,Retail,Buenos Aires,2022-11-17,31,1317446,814,Activo
+CLI-00399,María,Moreno,Retail,Buenos Aires,2024-07-30,50,1133133,777,Activo
+CLI-00400,Florencia,Fernández,Private Banking,CABA,2020-04-19,47,41689127,880,Activo
+CLI-00401,Isabella,González,Retail,Buenos Aires,2022-03-01,27,1186248,771,Activo
+CLI-00402,Nicolás,García,Retail,Buenos Aires,2021-10-14,28,1898843,817,Suspendido
+CLI-00403,Carolina,García,Premium,CABA,2020-10-08,24,2403259,836,Suspendido
+CLI-00404,Diego,Molina,Premium,Tucumán,2024-04-03,67,3167590,863,Activo
+CLI-00405,Mateo,Romero,Retail,CABA,2020-01-11,27,439854,672,Inactivo
+CLI-00406,Romina,Castro,Retail,CABA,2024-09-06,31,1550925,617,Activo
+CLI-00407,Isabella,Torres,Private Banking,Buenos Aires,2022-05-16,29,27334169,813,Activo
+CLI-00408,Agustina,Molina,Premium,CABA,2020-09-06,25,2200087,706,Activo
+CLI-00409,Carolina,Molina,Premium,Córdoba,2022-07-25,26,1664971,742,Inactivo
+CLI-00410,Alejandro,Ríos,Premium,Tucumán,2023-01-02,23,3850611,734,Activo
+CLI-00411,Camila,Moreno,Private Banking,Salta,2021-05-10,67,17635278,816,Activo
+CLI-00412,Isabella,Ríos,Premium,Tucumán,2020-01-04,61,2679817,713,Activo
+CLI-00413,Lucas,Castro,Retail,Rosario,2022-05-03,33,1793287,904,Activo
+CLI-00414,Paula,Castro,Retail,CABA,2022-01-08,26,1503226,806,Activo
+CLI-00415,María,Álvarez,Premium,Rosario,2024-05-29,54,3524281,670,Activo
+CLI-00416,Tomás,Ruiz,Retail,Buenos Aires,2024-11-23,52,491298,758,Activo
+CLI-00417,Florencia,Martínez,Premium,Misiones,2021-06-03,69,1268124,823,Activo
+CLI-00418,Sofía,Ríos,Retail,Córdoba,2021-12-07,37,1937088,686,Activo
+CLI-00419,Martín,Rodríguez,Premium,Buenos Aires,2024-02-14,70,2594684,742,Activo
+CLI-00420,Valentina,Herrera,Retail,Tucumán,2021-12-22,56,1109985,836,Activo
+CLI-00421,Valentina,García,Premium,Buenos Aires,2023-11-25,52,3849692,604,Inactivo
+CLI-00422,Juan,Torres,Retail,CABA,2020-05-09,67,1359823,631,Inactivo
+CLI-00423,Juan,Díaz,Private Banking,CABA,2021-02-16,24,21386193,833,Activo
+CLI-00424,Paula,Medina,Premium,CABA,2021-09-27,54,2870272,597,Activo
+CLI-00425,Santiago,Torres,Premium,Buenos Aires,2021-06-02,24,4359531,821,Activo
+CLI-00426,Nicolás,Suárez,Retail,Santa Fe,2022-01-01,71,500252,843,Activo
+CLI-00427,Tomás,Herrera,Premium,Santa Fe,2020-09-11,45,3032706,880,Activo
+CLI-00428,Carolina,Medina,Corporate,CABA,2022-03-02,43,6134272,789,Inactivo
+CLI-00429,Lucas,Moreno,Retail,CABA,2022-01-22,55,959353,795,Activo
+CLI-00430,Valentina,Vargas,Retail,CABA,2020-06-10,49,1663436,774,Activo
+CLI-00431,Lucas,Díaz,Retail,CABA,2021-08-24,42,615163,758,Activo
+CLI-00432,Diego,Molina,Premium,Misiones,2023-09-15,40,2485536,610,Inactivo
+CLI-00433,Diego,Ruiz,Premium,CABA,2024-01-09,49,1898958,692,Activo
+CLI-00434,Florencia,Molina,Retail,Rosario,2022-07-04,24,1924240,740,Activo
+CLI-00435,Juan,Martínez,Premium,Santa Fe,2022-06-09,39,3882128,607,Activo
+CLI-00436,Florencia,Castro,Retail,Buenos Aires,2023-10-06,62,1251884,626,Inactivo
+CLI-00437,Valentina,González,Retail,Córdoba,2024-06-28,69,1824827,802,Activo
+CLI-00438,Diego,Rodríguez,Corporate,Buenos Aires,2020-10-19,60,14376443,731,Activo
+CLI-00439,Florencia,Ruiz,Retail,Buenos Aires,2020-09-15,26,894918,490,Activo
+CLI-00440,Romina,García,Retail,CABA,2022-02-23,58,467916,671,Activo
+CLI-00441,Florencia,Herrera,Premium,Buenos Aires,2023-10-22,50,2755937,757,Activo
+CLI-00442,Martín,Castro,Premium,Salta,2024-04-11,26,3607202,711,Activo
+CLI-00443,Mateo,Fernández,Retail,Buenos Aires,2022-01-21,47,1059314,703,Inactivo
+CLI-00444,Valentina,Medina,Retail,CABA,2020-08-20,23,1942822,839,Activo
+CLI-00445,Sofía,Suárez,Retail,Córdoba,2022-11-26,46,1577913,698,Activo
+CLI-00446,Diego,Romero,Retail,Mar del Plata,2024-05-06,38,1876474,526,Activo
+CLI-00447,Carolina,Romero,Retail,Mar del Plata,2023-06-07,40,1855382,790,Activo
+CLI-00448,Lucas,Herrera,Premium,Salta,2020-09-08,30,4777012,594,Activo
+CLI-00449,Lucas,Díaz,Premium,Misiones,2020-12-19,67,3066931,677,Activo
+CLI-00450,Lucas,Vargas,Premium,Buenos Aires,2023-09-29,44,4176028,757,Activo
+CLI-00451,Camila,Pérez,Premium,CABA,2023-01-15,40,4938516,717,Activo
+CLI-00452,Valentina,Ruiz,Retail,Buenos Aires,2023-12-28,67,1868466,736,Activo
+CLI-00453,Santiago,García,Retail,Buenos Aires,2022-11-07,36,654515,811,Inactivo
+CLI-00454,María,Ruiz,Premium,Buenos Aires,2021-04-29,72,3272078,653,Activo
+CLI-00455,Diego,Vargas,Retail,Córdoba,2023-02-08,58,1173662,726,Activo
+CLI-00456,Lucas,Torres,Private Banking,Rosario,2020-09-22,61,13785823,779,Activo
+CLI-00457,Carolina,Castro,Premium,Córdoba,2022-03-26,67,4215157,831,Activo
+CLI-00458,Gonzalo,Martínez,Retail,Buenos Aires,2022-04-21,71,1258644,724,Activo
+CLI-00459,Lucas,Herrera,Retail,CABA,2020-09-13,42,1747081,812,Activo
+CLI-00460,Florencia,García,Retail,Buenos Aires,2022-08-12,65,1484982,658,Inactivo
+CLI-00461,Gonzalo,Pérez,Corporate,Rosario,2024-12-03,71,12249336,788,Activo
+CLI-00462,Alejandro,Rodríguez,Premium,Buenos Aires,2024-04-21,30,3014532,790,Activo
+CLI-00463,Martín,Torres,Retail,Córdoba,2024-08-29,29,1486538,713,Activo
+CLI-00464,Isabella,Ruiz,Premium,Rosario,2020-12-03,32,2553337,729,Activo
+CLI-00465,Mateo,Romero,Retail,Tucumán,2022-11-28,40,565381,604,Activo
+CLI-00466,Martín,Torres,Premium,Tucumán,2023-07-24,57,2351131,725,Activo
+CLI-00467,Alejandro,Pérez,Retail,Mendoza,2023-06-12,56,595933,788,Activo
+CLI-00468,Valentina,Molina,Retail,Rosario,2023-04-27,59,723368,693,Inactivo
+CLI-00469,Gonzalo,Rodríguez,Retail,Mar del Plata,2024-01-15,60,1108039,687,Activo
+CLI-00470,Juan,Ríos,Retail,CABA,2024-08-17,23,570336,721,Activo
+CLI-00471,Gonzalo,Moreno,Private Banking,CABA,2021-06-26,63,22147110,865,Suspendido
+CLI-00472,Carolina,Vargas,Retail,Mar del Plata,2023-06-19,62,463514,834,Activo
+CLI-00473,Carolina,Fernández,Retail,Buenos Aires,2021-08-16,63,1033537,863,Activo
+CLI-00474,Camila,Herrera,Corporate,Buenos Aires,2024-07-06,65,9813102,806,Activo
+CLI-00475,Valentina,Herrera,Corporate,Córdoba,2020-05-29,66,4005173,774,Activo
+CLI-00476,Santiago,Díaz,Corporate,Córdoba,2022-05-01,52,10792046,854,Activo
+CLI-00477,Nicolás,Ruiz,Retail,Buenos Aires,2023-05-27,31,1055533,718,Activo
+CLI-00478,Alejandro,Vargas,Corporate,Buenos Aires,2022-03-27,30,9216632,743,Activo
+CLI-00479,Diego,López,Retail,Mendoza,2020-08-05,42,906961,598,Activo
+CLI-00480,Martín,López,Corporate,Córdoba,2021-07-01,50,7159388,744,Suspendido
+CLI-00481,Romina,Moreno,Premium,CABA,2020-04-13,40,2811241,745,Activo
+CLI-00482,Gonzalo,Díaz,Retail,Buenos Aires,2021-05-23,32,1086682,766,Inactivo
+CLI-00483,Carolina,Castro,Retail,Santa Fe,2021-01-23,70,734165,682,Activo
+CLI-00484,Carolina,González,Retail,CABA,2022-08-14,53,1047056,761,Activo
+CLI-00485,Diego,Fernández,Corporate,Tucumán,2020-07-03,47,11479950,729,Activo
+CLI-00486,Juan,Rodríguez,Corporate,Mendoza,2021-03-16,59,8920597,783,Activo
+CLI-00487,Carolina,Torres,Retail,Rosario,2021-07-30,53,1653087,642,Activo
+CLI-00488,Agustina,García,Retail,Misiones,2023-01-04,22,625437,677,Activo
+CLI-00489,Florencia,Álvarez,Premium,Mar del Plata,2024-12-12,38,4251389,712,Activo
+CLI-00490,Juan,Ríos,Corporate,CABA,2022-01-19,24,9720644,820,Inactivo
+CLI-00491,Paula,Torres,Retail,Salta,2023-02-24,34,1160267,791,Activo
+CLI-00492,Diego,Vargas,Retail,Rosario,2020-05-30,46,1457500,677,Activo
+CLI-00493,Romina,López,Premium,Córdoba,2021-07-26,61,4053798,569,Activo
+CLI-00494,Florencia,Díaz,Premium,CABA,2020-09-20,28,2852151,696,Activo
+CLI-00495,Martín,Romero,Premium,Buenos Aires,2023-02-16,45,4366553,754,Inactivo
+CLI-00496,Alejandro,Rodríguez,Premium,Mar del Plata,2023-05-18,54,2883539,791,Activo
+CLI-00497,Nicolás,Medina,Retail,Buenos Aires,2020-04-02,24,687386,726,Activo
+CLI-00498,Romina,Castro,Private Banking,Rosario,2022-11-29,51,17995238,782,Activo
+CLI-00499,Nicolás,Pérez,Retail,Mar del Plata,2020-10-13,42,1685697,739,Activo
+CLI-00500,Gonzalo,Díaz,Corporate,Rosario,2022-03-15,61,8020319,823,Activo

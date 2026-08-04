@@ -1,0 +1,19 @@
+producto_id,nombre,tipo,segmento,tasa,comision_mensual,activos
+PRD-001,Caja de Ahorro Pesos,Cuentas,Retail,0.0,0,12500
+PRD-002,Caja de Ahorro Dólares,Cuentas,Retail,0.001,500,3200
+PRD-003,Cuenta Corriente,Cuentas,Premium,0.0,2500,5800
+PRD-004,Plazo Fijo 30 días,Inversiones,Retail,0.075,0,8900
+PRD-005,Plazo Fijo 90 días,Inversiones,Premium,0.088,0,4500
+PRD-006,Fondo Común Inversión,Inversiones,Premium,0.065,1200,2100
+PRD-007,Préstamo Personal,Préstamos,Retail,0.145,0,6300
+PRD-008,Préstamo Hipotecario,Préstamos,Premium,0.085,0,1800
+PRD-009,Préstamo Prendario,Préstamos,Retail,0.125,0,2400
+PRD-010,Tarjeta de Crédito Clásica,Tarjetas,Retail,0.22,800,11000
+PRD-011,Tarjeta de Crédito Gold,Tarjetas,Premium,0.19,2200,4500
+PRD-012,Tarjeta de Crédito Platinum,Tarjetas,Private Banking,0.16,5500,800
+PRD-013,Seguro de Vida,Seguros,Retail,0.0,1500,5600
+PRD-014,Seguro de Hogar,Seguros,Premium,0.0,2800,2100
+PRD-015,Cuenta Empresaria,Cuentas,Corporate,0.0,8000,1200
+PRD-016,Préstamo Empresario,Préstamos,Corporate,0.11,0,950
+PRD-017,Wealth Management,Inversiones,Private Banking,0.05,15000,320
+PRD-018,Comercio Exterior,Servicios,Corporate,0.0,12000,480
